@@ -10,14 +10,10 @@ Automation consultant and Computer Science grad (UBC Okanagan) based in Burnaby,
 - **Hardware tinkering:** I dig into why my own machines misbehave, from stray scheduled tasks to GPU settings, until I find the cause.
 ## Projects
  
-| Project | What it is |
-| --- | --- |
-| [network-threat-detect](https://github.com/Sea-Bassey/network-threat-detect) | [ADD: one line] |
-| [OSPREY-Numerical-Analysis](https://github.com/Sea-Bassey/OSPREY-Numerical-Analysis) | [ADD: one line] |
-| [Ry-Stats-Library](https://github.com/Sea-Bassey/Ry-Stats-Library) | [ADD: one line] |
- 
-## Get in touch
- 
-- LinkedIn: [ADD: your LinkedIn URL]
-- Email: [ADD: a public email you are happy to share, or delete this line]
+| Project | What it is | Status
+| --- | --- | --- |
+| TBD | TBD | TBD |
+| TBD | TBD | TBD |
+
+
  
