@@ -4,10 +4,10 @@ Automation consultant and Computer Science grad (UBC Okanagan) based in Burnaby,
  
 ## Beyond work
  
-- **Local AI:** running and experimenting with AI models on my own hardware, an RTX 4060 laptop GPU with 8 GB of VRAM, and learning what fits and what does not.
-- **Algorithmic trading:** a long-running personal project building an automated trading bot, starting with paper trading and small-scale testing.
-- **Game modding and debugging:** I run a heavily modded PC game with a Lua-based mod loader, and I enjoy tracking down the one broken config line or script that crashes everything.
-- **Hardware tinkering:** I dig into why my own machines misbehave, from stray scheduled tasks to GPU settings, until I find the cause.
+- **Local AI:** running and experimenting with AI models on local hardware
+- **Algorithmic trading:** a long-running personal project building an automated trading bot
+- **Game modding and debugging:** I run a heavily modded PC game with a Lua-based mod loader
+- **Hardware tinkering:** I dig into why and how different machines misbehave
 ## Projects
  
 | Project | What it is | Status
