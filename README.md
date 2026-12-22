@@ -1,6 +1,6 @@
 # Hi, I'm Charles B.
 
-**Automation consultant and Computer Science grad (UBC Okanagan) in Burnaby, BC, working towards becoming a cybersecurity professional.**
+**Automation consultant and Computer Science grad (UBC); working towards becoming a cybersecurity professional.**
 
 I help teams replace repetitive manual work with reliable tools. Outside of work I build apps, take games apart to see how they run, and study security.
 
