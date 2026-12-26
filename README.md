@@ -25,7 +25,7 @@ I help teams replace repetitive manual work with reliable tools. Outside of work
       <a href="https://github.com/Sea-Bassey/Technical-Area-FL27"><img src="https://raw.githubusercontent.com/Sea-Bassey/Technical-Area-FL27/HEAD/docs/images/office.jpg" alt="Technical Area: the in-game manager office screen"></a>
       <h3><a href="https://github.com/Sea-Bassey/Technical-Area-FL27">Technical Area</a></h3>
       <p>An in-game manager app for SP Football Life 2027: squad, tactics, finances, scouting and staff, by mouse, keyboard or controller.</p>
-      <p><b>Public beta</b> · Lua, Python</p>
+      <p><b>Public beta (0.9)</b> · Lua, C++</p>
     </td>
   </tr>
 </table>
@@ -34,7 +34,7 @@ I help teams replace repetitive manual work with reliable tools. Outside of work
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| [FL27-Toolkit](https://github.com/Sea-Bassey/FL27-Toolkit) | Game modules and build tools, including a transfer AI for computer-run clubs, plus notes on game memory and crash fixes | Released |
+| [FL27-Toolkit](https://github.com/Sea-Bassey/FL27-Toolkit) | The game modules behind Technical Area, including a transfer AI for computer-run clubs, new youth players, board budgets and a crash fix | Released |
 | Auto Investor | Automated trading bot, starting with crypto and small test amounts before moving to other markets | In development |
 | SysTool Kit | One-stop PC toolkit: live system monitor, process and service manager, disk cleanup, network and security tools, and a built-in terminal | In design |
 | [Numerical Analysis](https://github.com/almsam/Numerical-Analysis-code) | Open-source Python library of numerical methods and curve fitting, led by [@almsam](https://github.com/almsam) | Past contributor |
